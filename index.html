@@ -1,0 +1,83 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="recipe-finder-container">
+      <h1>Recipe Finder</h1>
+      <form action="" id="search-form" class="search-box">
+        <input type="text" id="search-input" placeholder="Search by name (eg. 'carrot')"  />
+
+        <button type="submit" id="search-button">Search</button>
+      </form>
+
+      <div class="randam-button-container">
+        <button class="randam-button" id="randam-button"> Get Random Recipe</button>
+      </div>
+      <div class="message   c" id="message-area">Search for a recipe or get a random one!</div>
+      <div class="results-grid" id="results-grid">
+        <!-- <div class="recipe-item">
+            <img src="https://images.pexels.com/photos/2673353/pexels-photo-2673353.jpeg" alt="Biriyani">
+            <h3>Biriyani</h3>
+        </div>
+        -->
+      </div>
+    </div>
+
+
+    <div class="modal-container hidden" id="recipe-modal">
+        <div class="modal-content">
+            <button id="modal-close-btn" class="modal-close-btn">+</button>
+            <div id="recipe-details-content">
+                <!-- Details will be loaded from the js -->
+<!-- 
+                <h2>Biriyani</h2>
+                <img src="https://images.pexels.com/photos/2673353/pexels-photo-2673353.jpeg" alt="Biriyani">
+                <h3>Category: Dessert</h3>
+                <h3>Area: British</h3>
+                <h3>Ingredients</h3>
+
+                <ul>
+                    <li>300g Basmati rice</li>
+                    <li>2 Chicken breasts</li>
+                    <li>1 Onion</li>
+                    <li>2 Garlic cloves</li>
+                    <li>1 tsp Ginger</li>
+                    <li>1 tsp Turmeric</li>
+                    <li>1 tsp Garam masala</li>
+                    <li>Salt and pepper to taste</li>
+                </ul>
+
+                <h3>Instructions</h3>
+
+                <p>1. Rinse the Basmati rice under cold water until the water runs clear. Soak it in water for 30 minutes, then drain.
+                 In a large pot, heat some oil over medium heat. Add the chopped onion and garlic, and sauté until translucent.
+                 Add the chicken breasts, ginger, turmeric, and garam masala. Cook until the chicken is browned on all sides.
+                 Stir in the soaked rice and non-vegetable stock. Bring to a boil, then reduce heat to low and cover.
+                 Cook for 15-20 minutes, or until the rice is tender and the liquid is absorbed. Fluff with a fork and serve.
+                </p>
+
+                <h3>Video Recipe</h3>
+
+                <div class="video-wrapper">
+                    <a href="https://youtu.be/Mve7xXFwrgY?si=A1bmC8Kky5fONU5r" target="_blank">Watch on YouTube</a>
+                </div>
+
+                <div class="source-wrapper">
+                    <a href="#" target="_blank">View Original Source</a>
+                </div> -->
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
